@@ -1,0 +1,8 @@
+Simu2D is used to compute the time dependent temperature
+distribution within a wooden CLT element. The outer and inner surface
+temperatures change in time. These are measured and then used to
+compute the wooden wall temperature distribution.
+
+
+Testing:
+To test if the code runs correctly, execute run_test.py
